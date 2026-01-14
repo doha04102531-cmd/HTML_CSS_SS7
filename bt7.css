@@ -1,0 +1,45 @@
+body {
+    border: 1px solid black;
+    margin-right: 1000px;
+    height: 500px;
+    margin: 200px;
+    width: 400px;
+}
+
+h1 {
+    color: #0f766e;
+}
+
+.fb {
+    background-color: #0ea5a4;
+    border-radius: 2px;
+    padding: 7px;
+    color: #fff;
+    text-align: center;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+
+h1 {
+    text-align: center;
+}
+
+label {
+    color: #2a6d79;
+    padding: 10px;
+}
+
+
+input {
+    width: 370px;
+    margin: 10px;
+}
+
+select {
+    width: 350px;
+}
+
+textarea {
+    width: 350px;
+}

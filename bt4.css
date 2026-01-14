@@ -1,0 +1,21 @@
+h2 {
+    color: #1eceff;
+    text-align: center;
+}
+
+.box {
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    background-color: #fff;
+    text-align: center;
+
+}
+
+.all {
+    background-color: #f1f2f1;
+    margin: auto;
+}
